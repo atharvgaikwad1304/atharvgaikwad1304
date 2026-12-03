@@ -20,7 +20,7 @@
 
 - 🎓 2nd-year Robotics & AI Engineering student at ADCET, Ashta.
 - 🤖 Interested in AI, Machine Learning and Autonomous Robotics.
-- 🌱 Building my skills through practical learning and projects.
+- 🌱 Building my technical skills through practical learning and projects.
 - 🔬 Exploring intelligent systems and real-world applications.
 
 ---
@@ -29,7 +29,6 @@
 
 ## 🔭 What I'm Currently Working On
 
-- 🐍 Improving Python and Data Analysis skills.
 - 🧠 Learning Machine Learning fundamentals.
 - 🤖 Exploring ROS 2 and robotic systems.
 - ⚙️ Learning PLC programming and automation.
@@ -40,28 +39,28 @@
 
 ## 🛠️ Languages & Technologies
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c" alt="Programming Languages"/>
 </p>
 
-### Libraries & Frameworks
+### 🧠 Libraries & Frameworks
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=opencv,pytorch,sklearn" />
+  <img src="https://skillicons.dev/icons?i=opencv,pytorch,sklearn" alt="Libraries and Frameworks"/>
 </p>
 
-### Robotics, Tools & Platforms
+### 🤖 Robotics, Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,linux,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=arduino,linux,git,github,vscode" alt="Tools and Platforms"/>
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/ROS%202-Robotics-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Gazebo-Simulation-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PLC-Programming-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ROS%202-Robotics-blue?style=for-the-badge" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/Gazebo-Simulation-orange?style=for-the-badge" alt="Gazebo"/>
+  <img src="https://img.shields.io/badge/PLC-Programming-0078D4?style=for-the-badge" alt="PLC Programming"/>
 </p>
 
 ---
@@ -77,30 +76,12 @@
 
 ---
 
-## 🔥 Contribution Streak
+<!-- ================= CONTRIBUTION STREAK ================= -->
+
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=atharvgaikwad1304&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atharvgaikwad1304&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
----
-
-<!-- ================= REPOSITORY OVERVIEW ================= -->
-
-## 🏆 Repository Overview
-
-<p align="center">
-  <img src="https://img.shields.io/github/repos/atharvgaikwad1304?label=Public%20Repositories&style=for-the-badge&color=blue" alt="Public Repositories"/>
-  <img src="https://img.shields.io/github/stars/atharvgaikwad1304?affiliations=OWNER&label=Stars%20Received&style=for-the-badge&color=yellow" alt="Stars Received"/>
-  <img src="https://img.shields.io/github/followers/atharvgaikwad1304?label=Followers&style=for-the-badge&color=green" alt="Followers"/>
+  <img src="https://streak-stats.demolab.com?user=atharvgaikwad1304&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
