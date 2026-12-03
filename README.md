@@ -1,3 +1,4 @@
+
 <!-- ================= HEADER ================= -->
 
 <h1 align="center">Hi 👋, I'm Atharv Gaikwad</h1>
@@ -10,17 +11,6 @@
   <img src="https://komarev.com/ghpvc/?username=atharvgaikwad1304&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/atharvgaikwad1304?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
 </p>
-
----
-
-<!-- ================= ABOUT ME ================= -->
-
-## 👨‍💻 About Me
-
-- 🎓 2nd-year Robotics & AI Engineering student at ADCET, Ashta.
-- 🤖 Interested in AI, Machine Learning and Autonomous Robotics.
-- 🌱 Building my technical skills through practical learning and projects.
-- 🔬 Exploring intelligent systems and real-world applications.
 
 ---
 
