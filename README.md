@@ -1,145 +1,119 @@
 
-<!-- ========== HEADER ========== -->
+<!-- ================= HEADER ================= -->
 
 <h1 align="center">Hi 👋, I'm Atharv Gaikwad</h1>
 
 <h3 align="center">
-  🤖 Robotics & AI Engineering Student | Exploring Machine Learning, Computer Vision & Autonomous Robotics
+  Robotics & AI Engineering Student | Exploring Machine Learning, Computer Vision & Autonomous Robotics
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=atharvgaikwad1304&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/atharvgaikwad1304">
-    <img src="https://img.shields.io/github/followers/atharvgaikwad1304?label=Followers&style=social" alt="GitHub Followers" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=atharvgaikwad1304&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/atharvgaikwad1304?label=Followers&style=for-the-badge&color=blue" alt="Followers"/>
 </p>
 
 ---
 
-<!-- ========== ABOUT ME ========== -->
+<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
-- 🎓 2nd-year **Robotics & AI Engineering** student at ADCET, Ashta.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Robotics.
-- 🌱 Currently learning **Python, Machine Learning, ROS 2 and Computer Vision**.
-- 🔬 Exploring research in intelligent systems and robotics.
-- 🚀 Interested in developing real-world solutions using AI and robotics.
-- 🤝 Open to learning, collaboration and meaningful projects.
+- 🎓 2nd-year Robotics & AI Engineering student at ADCET, Ashta.
+- 🤖 Interested in AI, Machine Learning and Autonomous Robotics.
+- 🌱 Building my skills through practical learning and projects.
+- 🔬 Exploring intelligent systems and real-world applications.
 
 ---
 
-<!-- ========== CURRENT FOCUS ========== -->
+<!-- ================= CURRENT WORK ================= -->
 
 ## 🔭 What I'm Currently Working On
 
-- 📚 Strengthening my Python and Data Analysis skills.
+- 🐍 Improving Python and Data Analysis skills.
 - 🧠 Learning Machine Learning fundamentals.
 - 🤖 Exploring ROS 2 and robotic systems.
-- 💧 Exploring a Smart Water Tap project for water usage monitoring and control.
+- ⚙️ Learning PLC programming and automation.
 
 ---
 
-<!-- ========== TECHNOLOGIES ========== -->
+<!-- ================= TECH STACK ================= -->
 
-## 🛠️ Languages and Tools
+## 🛠️ Languages & Technologies
 
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c" />
 </p>
 
-### Libraries and Technologies
+### Libraries & Frameworks
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=opencv,git,linux,arduino,vscode" />
+  <img src="https://skillicons.dev/icons?i=opencv,pytorch,sklearn" />
+</p>
+
+### Robotics, Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,linux,git,github,vscode" />
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/ROS%202-22314E?style=for-the-badge&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gazebo-6D4AFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ROS%202-Robotics-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Gazebo-Simulation-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PLC-Programming-0078D4?style=for-the-badge" />
 </p>
 
 ---
 
-<!-- ========== GITHUB ANALYTICS ========== -->
+<!-- ================= GITHUB ANALYTICS ================= -->
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=atharvgaikwad1304&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github&show=stars,commits,prs,issues,contribs" alt="GitHub Statistics" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvgaikwad1304&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-### 🏆 Repository Overview
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fatharvgaikwad1304&query=%24.public_repos&label=Public%20Repositories&color=0e75b6&style=for-the-badge" alt="Public Repositories" />
-  <img src="https://img.shields.io/github/followers/atharvgaikwad1304?label=Followers&color=blue&style=for-the-badge" alt="Followers" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=atharvgaikwad1304&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=atharvgaikwad1304&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
 
-<!-- ========== STREAK STATS ========== -->
-
-## 🔥 GitHub Contribution Streak
+## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=atharvgaikwad1304&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=atharvgaikwad1304&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
-
-<!-- ========== CONTRIBUTION GRAPH ========== -->
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atharvgaikwad1304&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=atharvgaikwad1304&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
 </p>
 
 ---
 
-<!-- ========== PROJECTS ========== -->
+<!-- ================= REPOSITORY OVERVIEW ================= -->
 
-## 🚀 Featured Projects
+## 🏆 Repository Overview
 
-I'm currently building my technical foundation. More projects will be showcased here as I develop and publish them.
-
-<!-- Add project cards here when your repositories are ready.
-Example:
-<a href="https://github.com/atharvgaikwad1304/REPOSITORY_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=atharvgaikwad1304&repo=REPOSITORY_NAME&theme=tokyonight" />
-</a>
--->
+<p align="center">
+  <img src="https://img.shields.io/github/repos/atharvgaikwad1304?label=Public%20Repositories&style=for-the-badge&color=blue" alt="Public Repositories"/>
+  <img src="https://img.shields.io/github/stars/atharvgaikwad1304?affiliations=OWNER&label=Stars%20Received&style=for-the-badge&color=yellow" alt="Stars Received"/>
+  <img src="https://img.shields.io/github/followers/atharvgaikwad1304?label=Followers&style=for-the-badge&color=green" alt="Followers"/>
+</p>
 
 ---
 
-<!-- ========== CONNECT ========== -->
+<!-- ================= CONNECT ================= -->
 
 ## 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/atharvgaikwad1304" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
 <p align="center">
-  <b>⚡ Learning today, building tomorrow.</b>
-</p>
-
-<p align="center">
-  <i>Thanks for visiting my profile! Let's build something interesting together. 🤖</i>
+  <a href="https://github.com/atharvgaikwad1304">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
 </p>
